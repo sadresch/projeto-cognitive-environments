@@ -247,7 +247,7 @@ Chunking fixo com tamanho de 1000 caracteres e overlap de 200 caracteres. O over
 ---
 ## Vídeo de Demonstração
 
-[Link do vídeo](https://seu-link-aqui)
+[Link do vídeo](https://drive.google.com/file/d/1k57Ij9DKkwJJwJgeG4dHi0-afSyitI-o/view?usp=sharing)
 
 > O vídeo demonstra 3 consultas à API deployada com a URL em nuvem visível.
 
