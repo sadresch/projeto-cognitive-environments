@@ -1,0 +1,104 @@
+Manual Técnico de Azure Machine Learning
+
+Capítulo 1 - Introdução
+
+Azure Machine Learning (Azure ML) é a plataforma da Microsoft para
+desenvolvimento, treinamento, implantação e monitoramento de modelos de
+Machine Learning em escala.
+
+Capítulo 2 - Workspace
+
+O Workspace é o recurso central do Azure ML. Ele centraliza
+experimentos, modelos, pipelines, recursos computacionais e artefatos.
+
+Capítulo 3 - Resource Group
+
+Os recursos do Azure ML normalmente são organizados dentro de um
+Resource Group, facilitando administração, controle de custos e
+governança.
+
+Capítulo 4 - Experimentos
+
+Experimentos permitem rastrear execuções de treinamento, parâmetros
+utilizados e métricas obtidas.
+
+Capítulo 5 - Runs
+
+Uma Run representa uma execução individual de treinamento ou
+processamento de dados.
+
+Capítulo 6 - Datasets
+
+Datasets representam conjuntos de dados utilizados para treinamento,
+validação e inferência.
+
+Capítulo 7 - Datastores
+
+Datastores permitem conectar o Azure ML a fontes de armazenamento como
+Azure Blob Storage e Azure Data Lake.
+
+Capítulo 8 - Compute Instance
+
+Compute Instances são máquinas virtuais individuais destinadas ao
+desenvolvimento interativo e execução de notebooks.
+
+Capítulo 9 - Compute Cluster
+
+Compute Clusters permitem escalabilidade automática para treinamento de
+modelos em larga escala.
+
+Capítulo 10 - Pipelines
+
+Pipelines automatizam fluxos de trabalho de Machine Learning, incluindo
+preparação de dados, treinamento e implantação.
+
+Capítulo 11 - Model Registry
+
+O Model Registry armazena versões de modelos treinados para reutilização
+e governança.
+
+Capítulo 12 - Endpoints
+
+Endpoints permitem disponibilizar modelos para consumo por aplicações
+externas.
+
+Capítulo 13 - Batch Endpoints
+
+Batch Endpoints são utilizados para inferências em lote sobre grandes
+volumes de dados.
+
+Capítulo 14 - Monitoramento
+
+O Azure ML oferece monitoramento de execuções, métricas, logs e
+desempenho dos modelos implantados.
+
+Capítulo 15 - MLOps
+
+MLOps combina práticas de Machine Learning e DevOps para automatizar
+desenvolvimento, testes, implantação e monitoramento.
+
+Capítulo 16 - Responsible AI
+
+Responsible AI envolve transparência, explicabilidade, segurança,
+privacidade e mitigação de vieses.
+
+Capítulo 17 - Integração com Azure DevOps
+
+Azure ML pode ser integrado ao Azure DevOps para CI/CD de modelos de
+Machine Learning.
+
+Capítulo 18 - Integração com Databricks
+
+O Azure Databricks pode ser utilizado para engenharia de dados e
+treinamento de modelos integrados ao Azure ML.
+
+Capítulo 19 - Casos de Uso
+
+O Azure ML é utilizado para previsão de demanda, detecção de fraudes,
+classificação de documentos, recomendação de produtos e manutenção
+preditiva.
+
+Capítulo 20 - Boas Práticas
+
+Utilizar versionamento, monitoramento contínuo, validação de dados,
+controle de acesso e documentação adequada são práticas recomendadas.

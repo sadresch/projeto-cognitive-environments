@@ -1,0 +1,14 @@
+# Uncomment to enable Azure Monitor OpenTelemetry
+# Ref: aka.ms/functions-azure-monitor-python
+# azure-monitor-opentelemetry
+
+azure-functions
+openai
+azure-search-documents
+azure-identity
+
+langchain==0.3.26
+langchain-openai==0.3.27
+langchain-community==0.3.27
+
+pypdf
